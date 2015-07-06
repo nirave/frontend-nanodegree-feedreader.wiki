@@ -1,10 +1,10 @@
 ## About
 
-This website optimization repository is the sixth project of the Udacity's Front-End Web Developer Nanodegree program.
+This is the sixth project of the Udacity's Front-End Web Developer Nanodegree program.
 
-The purpose of this project was to add relevant tests to an RSS news reader application using Jasmine
+The purpose of this project was to add relevant tests to an RSS news reader application using Jasmine.
 
-See the README.md for a description of the tests created
+See the README.md for a description of the tests created.
 
 ## Origins
 
